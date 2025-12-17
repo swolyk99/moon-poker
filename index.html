@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Poker - The Only Poker App Paying Free Money Every Night!</title>
+    <link rel="preload" href="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/Final_Final_Moon_Poker_Logotype.png" as="image" type="image/png">
+    <link rel="preload" href="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/compressed-demo.mp4" as="video" type="video/mp4">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://moon-poker-media.s3.us-east-1.amazonaws.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;800;900&family=Exo+2:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        // IMMEDIATE video prefetch - start loading before page renders
+        (function() {
+            const videoUrl = 'https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/compressed-demo.mp4';
+            // Prefetch the video immediately
+            const link = document.createElement('link');
+            link.rel = 'prefetch';
+            link.as = 'video';
+            link.href = videoUrl;
+            document.head.appendChild(link);
+            
+            // Also preconnect to S3 for faster connection
+            const preconnect = document.createElement('link');
+            preconnect.rel = 'preconnect';
+            preconnect.href = 'https://moon-poker-media.s3.us-east-1.amazonaws.com';
+            document.head.appendChild(preconnect);
+        })();
+    </script>
+</head>
+<body>
+    <!-- Navigation -->same issue
+     
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/Final_Final_Moon_Poker_Logotype.png" alt="Moon Poker" class="logo-image" loading="eager" fetchpriority="high">
+            </div>
+            <div class="nav-links">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#download">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Free Poker,<br>Real Cash Prizes</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Play poker for free and compete for real cash prizes. Join thousands of players in nightly tournaments with ad-funded prize pools, live every night at 9 PM ET. Plus, enjoy mini games you can play anywhere, anytime.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <span class="btn-icon">📱</span>
+                        Download App
+                    </button>
+                    <button class="btn-secondary">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Moon Hero Image -->
+                <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/moon+hero+image.png" alt="Moon Poker Hero" class="hero-image">
+            </div>
+        </div>
+        
+        <!-- Floating Star Elements -->
+        <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/star-asset.png" alt="Star" class="floating-star star-1">
+        <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/star-asset.png" alt="Star" class="floating-star star-2">
+        <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/star-asset.png" alt="Star" class="floating-star star-3">
+        <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/star-asset.png" alt="Star" class="floating-star star-4">
+        <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/star-asset.png" alt="Star" class="floating-star star-5">
+    </section>
+
+    <!-- Moon Poker Everywhere Section -->
+    <section class="everywhere-section">
+        <div class="container">
+            <h2 class="section-title">Moon Poker Everywhere</h2>
+            <p class="everywhere-subtitle">See our community playing and winning cash across North America.</p>
+            
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-container">
+                        <video class="user-video" muted playsinline preload="metadata">
+                            <source src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/%243%2C000+Winner.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay">
+                            <span class="prize">$3,000 WIN!</span>
+                        </div>
+                    </div>
+                    <h3>$3,000 Winner</h3>
+                    <p>He won $3,000 for free, playing in our tournament. Sponsored by <a href="https://discadia.com/server/degen-tavern/" target="_blank" rel="noopener noreferrer" class="sponsor-link">Degen Tavern</a> and <a href="https://www.instagram.com/freezertarps/?hl=en" target="_blank" rel="noopener noreferrer" class="sponsor-link">Freezer Tarps</a>.</p>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-container">
+                        <video class="user-video" muted playsinline preload="metadata">
+                            <source src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/buffalo-moon.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay">
+                            <span class="location">🌍 Buffalo, NY</span>
+                        </div>
+                    </div>
+                    <h3>Moon Poker in Buffalo</h3>
+                    <p>Moon Poker at <a href="https://www.buffalobills.com/stadium/" target="_blank" rel="noopener noreferrer" class="sponsor-link">Highmark Stadium</a> for the <a href="https://www.buffalobills.com/" target="_blank" rel="noopener noreferrer" class="sponsor-link">Bills</a> against the <a href="https://www.patriots.com/" target="_blank" rel="noopener noreferrer" class="sponsor-link">Patriots</a>.</p>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-container">
+                        <video class="user-video" muted playsinline preload="metadata">
+                            <source src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/moon-at-game-7.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay">
+                            <span class="location">🌍 World Series</span>
+                        </div>
+                    </div>
+                    <h3>Moon Poker at The World Series</h3>
+                    <p>Playing Moon Poker at Game 7 of the World Series between the <a href="https://www.bluejays.com" target="_blank" rel="noopener noreferrer" class="sponsor-link">Toronto Blue Jays</a> and the <a href="https://www.losangelesdodgers.com" target="_blank" rel="noopener noreferrer" class="sponsor-link">Los Angeles Dodgers</a>.</p>
+                </div>
+            </div>
+            
+            <div class="everywhere-stats">
+                <div class="stat-item">
+                    <div class="stat-number">Available In</div>
+                    <div class="stat-label">THE UNITED STATES & CANADA</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">GAMEPLAY</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title how-it-works-title">
+                <span class="title-white">Free-to-Play</span> <span class="title-purple">Poker Tournaments</span>
+            </h2>
+            <div class="section-subheader">
+                <span class="subheader-text">Over</span>
+                <span class="stat-amount">
+                    <span class="stat-number">$140,000+</span>
+                </span>
+                <span class="subheader-text">Given Away to Date</span>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-ad">📺</div>
+                    </div>
+                    <h3>Ad-Generated Prize Pools</h3>
+                    <p>Our tournaments are completely free to play with prize pools funded by advertising revenue. No buy-in required.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-turbo">⚡</div>
+                    </div>
+                    <h3>Hyper-Turbo Tournaments</h3>
+                    <p>Fast-paced gameplay with nightly tournaments concluding in approximately 30 minutes. Quick action, big prizes.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-payout">💰</div>
+                    </div>
+                    <h3>Mini Game</h3>
+                    <p>Jump into fast, 3-handed mini games you can play anywhere. Perfect for earning extra STARS, sharpening your skills and even earning some cash on the go.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournament Section -->
+    <section class="tournament-section">
+        <div class="container">
+            <div class="tournament-content">
+                <div class="tournament-text">
+                    <h2 class="section-title">
+                        Nightly <span class="gradient-text">Hyper-Turbo Tournaments</span>
+                    </h2>
+                    <p class="tournament-description">
+                        Join our fast-paced tournaments every night at 9 PM ET. 
+                        First place prizes range from $100 USD to $3,000 USD, with all tournaments completing in just 30 minutes.
+                    </p>
+                    <div class="tournament-stats">
+                        <div class="stat">
+                            <div class="stat-number">$3,000 USD</div>
+                            <div class="stat-label">Max First Place Prize</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">9 PM ET</div>
+                            <div class="stat-label">Daily Tournament</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">30 Min</div>
+                            <div class="stat-label">Tournament Duration</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tournament-visual">
+                    <video 
+                        id="tournament-video"
+                        class="tournament-video" 
+                        autoplay 
+                        loop 
+                        muted 
+                        playsinline
+                        preload="auto"
+                        src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/compressed-demo.mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Completely Free</h3>
+                        <p>No buy-in required! Prize pools are generated through advertising revenue. Just download and start playing.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Hyper-Turbo Tournaments</h3>
+                        <p>Join fast-paced tournaments every night at 9 PM ET. All games complete in approximately 30 minutes with 10-minute late registration.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Win Big Prizes</h3>
+                        <p>First place prizes range from $100 USD to $3,000 USD. Win tournaments and get paid instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-text">
+                    <h2 class="section-title download-title">Download and Start Winning Now</h2>
+                    <p class="download-description">
+                        Download Moon Poker and start your journey to winning real cash prizes. 
+                        Available on iOS and Android.
+                    </p>
+                    <div class="download-buttons">
+                        <a href="https://moonpoker.acemlnd.com/lt.php?x=3DZy~GDKV6LPD88t-Q1HUxNy1q-gjQHxvxZlXXY3UqOg6XKvzky.zOFr242hi_g~jNY2YHn" class="btn-download ios" target="_blank">
+                            <div class="download-icon">📱</div>
+                            <div class="download-text">
+                                <div class="download-label">Download on the</div>
+                                <div class="download-store">App Store</div>
+                            </div>
+                        </a>
+                        <a href="https://moonpoker.acemlnd.com/lt.php?x=3DZy~GDKV6LPD88t-Q1HUxNy1q-gjQHxvxZlXXY3UqOg6XKvzky.zOFr242hi_g~jNY2YHn" class="btn-download android" target="_blank">
+                            <div class="download-icon">🤖</div>
+                            <div class="download-text">
+                                <div class="download-label">Get it on</div>
+                                <div class="download-store">Google Play</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="download-visual">
+                    <!-- App Screens Image -->
+                    <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/Moon+Screens.png" alt="Moon Poker App Screens" class="app-screens-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Our Team</h2>
+            <p class="team-subtitle">Meet the passionate team behind Moon Poker</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder">
+                            <span class="initials">BB</span>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Brittany Bell</h3>
+                    <p class="member-role">Chief Marketing Officer</p>
+                    <p class="member-bio">Brittany Bell is the Chief Marketing Officer at Moon Poker, leading the company's marketing, partnerships, and communications strategies. With a background in public relations and brand development, she's focused on building authentic connections, strategic collaborations, and creative campaigns that drive growth and engagement.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder">
+                            <span class="initials">MB</span>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Marisa Bourdeau</h3>
+                    <p class="member-role">Social Media Manager</p>
+                    <p class="member-bio">Marisa Bourdeau is the creative force behind Moon Poker's social presence, overseeing the brand's marketing, advertising, and communications strategies. With a strong foundation in graphic design and brand development, she designs all of Moon Poker's social and ad graphics, ensuring every post aligns with the brand's vision and stands out across platforms.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder">
+                            <span class="initials">JS</span>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Joe Sworyk</h3>
+                    <p class="member-role">Chief Technology Officer</p>
+                    <p class="member-bio">As Chief Technology Officer at Moon Poker, Joe Sworyk leads the development and innovation of the app's front end. He oversees the implementation of new features, ensures a seamless user experience, and drives ideation for future updates. With a hands-on approach to product development and a passion for creating intuitive, engaging interfaces, Joe plays a key role in shaping the technical vision and growth of Moon Poker.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder">
+                            <span class="initials">BR</span>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Beni Reydman</h3>
+                    <p class="member-role">Lead Engineer</p>
+                    <p class="member-bio">Beni is the lead engineer at Moon Poker, responsible for the deployment, security, and functionality of Moon Poker. He has been programming for well over a decade and is focused on continuing improving the overall application.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder">
+                            <span class="initials">AS</span>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Andy Sworyk</h3>
+                    <p class="member-role">Front End Developer</p>
+                    <p class="member-bio">As a Front End Developer at Moon Poker, Andy Sworyk focuses on building and maintaining the app's user-facing features. He brings ideas to life through clean, efficient code and helps deliver a smooth and engaging experience for players. Andy collaborates closely with the development team to refine design, improve performance, and implement new features that enhance gameplay across the platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title faq-title">FAQ</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is Moon Poker really free to play?</h3>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Moon Poker is completely free to play with no buy-in required. Prize pools are generated through advertising revenue, so you can win real money without spending anything.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>When are the daily tournaments?</h3>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Daily tournaments run every night at 9 PM ET with nightly prize pools from $100 to $5,000. All tournaments are hyper-turbo format, completing in approximately 30 minutes.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I get the app?</h3>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Moon Poker is available on both the App Store for iOS users and Google Play Store for Android users.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://moon-poker-media.s3.us-east-1.amazonaws.com/Website+Assets/Final_Final_Moon_Poker_Logotype.png" alt="Moon Poker" class="footer-logo" loading="lazy">
+                    <p>Owned by Moon Gaming Inc.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">TikTok</a>
+                    <a href="#" class="social-link">X (Twitter)</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Moon Gaming Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
